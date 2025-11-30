@@ -1,0 +1,69 @@
+# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.dll
+*.exe
+*.pdb
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+.vs/
+*.rsuser
+*.userosscache
+*.sln.docstates
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nuget.props
+*.nuget.targets
+*.db
+*.db-shm
+*.db-wal
+
+# Compiled output
+MessengerWeb/dist/
+MessengerWeb/tmp/
+MessengerWeb/out-tsc/
+MessengerWeb/bazel-out/
+
+# Node
+MessengerWeb/node_modules/
+MessengerWeb/npm-debug.log
+MessengerWeb/yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Miscellaneous
+MessengerWeb/.angular/
+MessengerWeb/.sass-cache/
+MessengerWeb/connect.lock
+MessengerWeb/coverage/
+MessengerWeb/libpeerconnection.log
+MessengerWeb/testem.log
+MessengerWeb/typings/
+MessengerWeb/__screenshots__/
+
+# System files
+.DS_Store
+Thumbs.db
